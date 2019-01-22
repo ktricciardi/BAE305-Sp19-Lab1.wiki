@@ -16,7 +16,7 @@ This lab was designed to get us familiar with the main electronic equipment, suc
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
-How did you test the system to get your results
+We first tested four resistors to determine their resistance values using both the Fluke and Generic DMMS. After 
 # Test Results
 What are your results?
 ![](https://github.com/ktricciardi/BAE305-Sp19-Lab1/ScreenShot2019-01-22at2.35.03PM.png)
