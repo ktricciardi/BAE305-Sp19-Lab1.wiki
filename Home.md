@@ -4,8 +4,7 @@
 # Summary
 This lab was designed to get us familiar with the main electronic equipment, such as a digital multimeter, an oscilloscope, a function generator 
 It is imperative that you understand how to use this equipment. The equipment used in this lab includes a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.) and a Direct Current Power Supply (DCPS). You will use these items to generate and measure several common types of electronic signals.
-Lab goal; summary of work performed; summary of outcome
-Lab 1 will be somewhat different since this is an introduction to the equipment.
+
 # Materials
 * 1.2 kΩ resistor
 * 4700 kΩ resistor
@@ -15,6 +14,7 @@ Lab 1 will be somewhat different since this is an introduction to the equipment.
 * 10 μF polarized capacitor
 * .01 μF non-polarized capacitor
 * 1 μF non-polarized capacitor 
+
 # Test Equipment
 List multimeters and other equipment used for testing and creating results.
 # Test Procedures
