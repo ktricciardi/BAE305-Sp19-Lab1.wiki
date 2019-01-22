@@ -19,6 +19,6 @@ List multimeters and other equipment used for testing and creating results.
 How did you test the system to get your results
 # Test Results
 What are your results?
-![](BAE305-Sp19-Lab1/Screen Shot 2019-01-22 at 2.35.03 PM.png)
+![](https://github.com/ktricciardi/BAE305-Sp19-Lab1/Screen Shot 2019-01-22 at 2.35.03 PM.png)
 # Discussion
 Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
