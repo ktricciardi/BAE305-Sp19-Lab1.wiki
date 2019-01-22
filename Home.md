@@ -7,7 +7,14 @@ It is imperative that you understand how to use this equipment. The equipment us
 Lab goal; summary of work performed; summary of outcome
 Lab 1 will be somewhat different since this is an introduction to the equipment.
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project)
+* 1.2 kΩ resistor
+* 4700 kΩ resistor
+* 270 kΩ resistor
+* .082 kΩ resistor
+* 100 μF polarized capacitor
+* 10 μF polarized capacitor
+* .01 μF non-polarized capacitor
+* 1 μF non-polarized capacitor 
 # Assembly Procedures
 Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
 You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
