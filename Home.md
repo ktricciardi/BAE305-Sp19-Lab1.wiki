@@ -2,9 +2,7 @@
 
 # By: Katie Ricciardi and Whitney Phelps
 # Summary
-This lab was designed to get us familiar with the main electronic equipment, such as a digital multimeter, an oscilloscope, a function generator 
-It is imperative that you understand how to use this equipment. The equipment used in this lab includes a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.) and a Direct Current Power Supply (DCPS). You will use these items to generate and measure several common types of electronic signals.
-
+This lab was designed to get us familiar with the main electronic equipment, such as a digital multimeter, an oscilloscope, a function generator, and a direct current power supply. Using different materials, like resistors and capacitors, we tested the uses of these pieces of equipment and saw how accurate they were. We also looked at different voltages on the DC power supply and the function generator. We found the Fluke multimeter to be more accurate than the generic one. 
 # Materials
 * 1.2 kΩ resistor
 * 4700 kΩ resistor
